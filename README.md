@@ -1,91 +1,175 @@
-# E-Commerce Sales & Customer Analytics Dashboard
 
-An interactive Power BI project for exploring e-commerce sales performance, order trends, customer behaviour, category performance, delivery outcomes, and customer reviews.
+# 🛒 E-Commerce Sales & Customer Analytics Dashboard
 
-## Project overview
+**Power BI | Power Query | DAX**
 
-This repository contains Power BI dashboard files and supporting documentation for an e-commerce analytics project. The report is organized into three analytical views:
+An interactive Power BI dashboard built to explore e-commerce sales, customer behaviour, order trends, and delivery performance.
 
-1. **Orders Trend** – tracks order volume over time, revenue, average order value, category revenue, and geographic revenue distribution.
-2. **Customers Analytics** – examines orders and revenue by customer state and city, category contribution, and customer review ratings.
-3. **Sales Trend** – presents sales and revenue trends, year-over-year comparisons, rolling 30-day revenue, delivered orders, GMV, freight value, and items per order.
+The project covers three main areas: order trends, customer analytics, and overall sales performance. It brings different aspects of e-commerce data together to make it easier to track revenue, understand customers, and identify sales patterns.
 
-The Power BI model uses a set of fact tables and a date dimension. The visible model includes `bi_fact_sales`, `bi_fact_order`, `bi_fact_review_l...`, `bi_payments_order`, and `DimDate`.
+---
 
-## Repository structure
+## ★ About the Project
+
+The idea behind this project was to analyse how an e-commerce business performs across its sales and customer activities.
+
+I used Power BI to explore order patterns, revenue trends, customer locations, product categories, delivery outcomes, and customer reviews.
+
+**Work covered in this project:**
+
+- Analysed order volume and revenue trends.
+- Compared sales performance across product categories.
+- Explored customer distribution by state and city.
+- Examined customer review ratings.
+- Tracked delivery performance and order status.
+- Created time-based measures for YoY growth and rolling 30-day revenue.
+- Built an interactive three-page Power BI dashboard.
+
+---
+
+## ★ Dashboard Pages
+
+The report is divided into three pages, each focusing on a different part of the business.
+
+### 1. Orders Trend
+
+![Orders Trend](assets/screenshots/orders_trend.webp)
+
+This page gives an overview of order activity and revenue over time.
+
+**Analysis includes:**
+- Order volume over time
+- Total revenue
+- Average Order Value (AOV)
+- Revenue by product category
+- Revenue distribution across locations
+
+### 2. Customers Analytics
+
+![Customers Analytics](assets/screenshots/customers_analytics.webp)
+
+This page focuses on customer behaviour and geographical performance.
+
+**Analysis includes:**
+- Orders by state and city
+- Revenue by customer location
+- Category-wise revenue contribution
+- Customer review ratings
+- Comparison of customer activity across locations
+
+### 3. Sales Trend
+
+![Sales Trend](assets/screenshots/sales_trend.webp)
+
+This page focuses on sales performance and business growth.
+
+**Analysis includes:**
+- Sales and revenue trends
+- Year-over-Year (YoY) comparison
+- Rolling 30-day revenue
+- Delivered orders
+- Gross Merchandise Value (GMV)
+- Freight value
+- Items per order
+
+---
+
+## ★ Data Model
+
+The Power BI model uses fact tables and a date dimension to support sales, order, payment, and review analysis.
+
+The visible model includes:
+
+| Table | Purpose |
+|---|---|
+| `bi_fact_sales` | Sales and item-level information |
+| `bi_fact_order` | Order-related information |
+| `bi_fact_review_l...` | Customer review information |
+| `bi_payments_order` | Payment-related information |
+| `DimDate` | Date-based analysis and time intelligence |
+
+![Data Model](assets/screenshots/data_model.webp)
+
+---
+
+## ★ Key Metrics
+
+Some of the important metrics covered in the dashboard:
+
+| Metric | What it shows |
+|---|---|
+| Total Revenue | Overall revenue generated |
+| Total Orders | Number of orders placed |
+| Total Customers | Number of customers |
+| Average Order Value | Average revenue per order |
+| YoY % | Growth compared to the previous year |
+| Delivered Orders | Number of successfully delivered orders |
+| Previous Year Revenue | Revenue from the previous year |
+| GMV | Gross Merchandise Value |
+| Freight Value | Total shipping and freight charges |
+| Items per Order | Average number of items in an order |
+| Average Review Rating | Average customer review score |
+
+*The displayed values change depending on the selected dates, slicers, and filters.*
+
+---
+
+## ★ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Power BI Desktop | Dashboard development and data modelling |
+| Power Query | Data preparation and transformation |
+| DAX | KPI calculations and time-based analysis |
+| Relational Data Modelling | Organising fact tables and date dimensions |
+
+---
+
+## ★ Repository Structure
 
 ```text
 .
 ├── README.md
+│
 ├── docs/
 │   ├── PROBLEM_STATEMENT.md
 │   ├── SOLUTION_APPROACH.md
 │   └── PROJECT_DOCUMENTATION.md
+│
 ├── assets/
 │   └── screenshots/
 │       ├── data_model.webp
 │       ├── orders_trend.webp
 │       ├── customers_analytics.webp
 │       └── sales_trend.webp
+│
 ├── Ecommerce sales dashboard.pbix
 └── supply chain dashboard.pbix
 ```
 
-> Add the two `.pbix` files to the repository root before publishing. Power BI files are binary project files and are not reproduced by this documentation package.
+---
 
-## Dashboard previews
-
-### Orders Trend
-![Orders Trend](assets/screenshots/orders_trend.webp)
-
-### Customers Analytics
-![Customers Analytics](assets/screenshots/customers_analytics.webp)
-
-### Sales Trend
-![Sales Trend](assets/screenshots/sales_trend.webp)
-
-### Data model
-![Data Model](assets/screenshots/data_model.webp)
-
-## Key metrics shown in the report
-
-- Total revenue
-- Total orders
-- Total customers
-- Average order value (AOV)
-- Year-over-year (YoY) percentage
-- Delivered orders
-- Revenue from the previous year
-- Gross merchandise value (GMV)
-- Freight value
-- Items per order
-- Average review rating
-
-Metric values can change with slicers, filters, and the selected reporting period. Use the Power BI report as the source of truth for the current figures.
-
-## Tools and technologies
-
-- **Power BI Desktop** – data model, DAX measures, and interactive report pages
-- **Power Query** – data preparation and transformation (where applied in the PBIX)
-- **DAX** – KPI calculations and time-based analysis
-- **Relational data modelling** – fact tables and a date dimension
-
-## How to use
+## ★ How to Run
 
 1. Clone or download this repository.
-2. Open `Ecommerce sales dashboard.pbix` in Power BI Desktop.
-3. If Power BI prompts for data-source credentials or file paths, update the source settings to match your local data location.
-4. Refresh the data if the source files are available.
-5. Navigate through the report pages and use the available filters to explore the metrics.
+2. Install [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop).
+3. Open `Ecommerce sales dashboard.pbix`.
+4. If prompted, update the data-source paths and credentials.
+5. Refresh the data if the source files are available.
+6. Explore the dashboard using the report pages, slicers, and filters.
 
-The `supply chain dashboard.pbix` file is a separate related dashboard artifact. Open it independently in Power BI Desktop.
+The `supply chain dashboard.pbix` file is a separate dashboard and can be opened independently.
 
-## Notes
+---
 
-- The screenshots are static previews; interact with the `.pbix` report to use filters and cross-highlighting.
-- The exact source-file names, refresh configuration, and full relationship cardinalities should be verified in Power BI Desktop before publishing.
-- Do not commit confidential, licensed, or personally identifiable source data. If the dataset is publicly available, include its official source and license here.
+## ★ Notes
 
-## Author
+- The screenshots are static previews. Open the PBIX file to interact with the dashboard.
+- Data-source paths and refresh settings may need to be updated on another system.
+- Check the model relationships in Power BI Desktop before making changes.
+- Source datasets are not included in this repository.
+- Make sure any data shared publicly is permitted for redistribution.
 
-Add your name, LinkedIn profile, and contact details here.
+---
+
+*Built using Power BI to explore e-commerce sales, customer behaviour, and business performance.*
